@@ -1,0 +1,117 @@
+cc_prebuilt_library_shared {
+    name: "gatekeeper.mdfpp",
+    srcs: ["gatekeeper.mdfpp.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    relative_install_path: "hw",
+    ignore_max_page_size: true,
+    shared_libs: [
+        "libQSEEComAPI",
+        "libc++",
+        "libcrypto-v33",
+        "liblog",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libQSEEComAPI",
+    srcs: ["libQSEEComAPI.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    ignore_max_page_size: true,
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "libion_r8q_fingerprint",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libbauthserver",
+    srcs: ["libbauthserver.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    ignore_max_page_size: true,
+    shared_libs: [
+        "libbauthtzcommon",
+        "libbinder",
+        "libc++",
+        "libcrypto",
+        "libcutils",
+        "libegis_fp_normal_sensor_test",
+        "libgf_in_system_lib",
+        "liblog",
+        "libqfp_sensortest",
+        "libsynaFpSensorTestNwd",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libbauthtzcommon",
+    srcs: ["libbauthtzcommon.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    ignore_max_page_size: true,
+    shared_libs: [
+        "libQSEEComAPI",
+        "libc++",
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libegis_fp_normal_sensor_test",
+    srcs: ["libegis_fp_normal_sensor_test.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: [
+        "liblog",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libgf_in_system_lib",
+    srcs: ["libgf_in_system_lib.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libqfp_sensortest",
+    srcs: ["libqfp_sensortest.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: [
+        "libc++",
+        "libcutils",
+        "liblog",
+        "libutils",
+    ],
+}
+
+cc_prebuilt_library_shared {
+    name: "libsynaFpSensorTestNwd",
+    srcs: ["libsynaFpSensorTestNwd.so"],
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    shared_libs: [
+        "liblog",
+    ],
+}
