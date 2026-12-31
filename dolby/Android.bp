@@ -1,0 +1,27 @@
+// Everything here is 32-bit code for one process, which a 64-bit only build can
+// not make or check. See README.md for the origin of each file.
+
+prebuilt_bin {
+    name: "dolbyd",
+    srcs: [
+        "bin/dolbyd",
+        "bin/linker",
+    ],
+    soc_specific: true,
+    relative_install_path: "dolby",
+}
+
+prebuilt_lib {
+    name: "dolbyd-libraries",
+    srcs: ["lib/*.so"],
+    soc_specific: true,
+    relative_install_path: "dolby",
+}
+
+prebuilt_etc {
+    name: "dolbyd-tuning",
+    src: "dax-default.xml",
+    soc_specific: true,
+    relative_install_path: "dolby",
+    filename_from_src: true,
+}
